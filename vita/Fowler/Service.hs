@@ -9,22 +9,66 @@ service =
   -- \section*{Professional activities and service}
   -- \newcommand{\service}[2]{\subsubsection*{\textbf{#1}\hfill\textbf{#2}}}
   -- referee for PRIMUS September 2020
-  -- I am writing to let you know that the Committee on Committees has identified you as an ideal candidate to serve as the Chair of the Young Scholars Awards Selection Committee for a term of one year beginning 7/1/2025 and ending 6/30/2026. View the committee charge. The President believes that you have much to contribute to this committee as chair and very much hopes that you will accept this invitation.
-  [ entry "Vice chair for undergraduate studies" (since (autumn 2023))
+  [ entry "Department of Mathematics, Vice Chair for Undergraduate Studies" (since (autumn 2023))
+
+  , entry "Department of Mathematics, Executive Committee" (since (autumn 2023))
+
+  , entry "Department of Mathematics, Undergraduate Recruitment Committee, Chair" (since (autumn 2023))
+
+  , entry "Department of Mathematics, Communications Committee, Chair" (since (autumn 2026))
+
+  , entry "Department of Mathematics, Communications Committee" (2020 ~> 2026)
+      & also (2017 ~> 2018)
+
+  , entry "Department of Mathematics, Rosenblatt Lecture Selection Committee" (since (autumn 2025))
+
+  , entry "Department of Mathematics, faculty mentor for assistant professors" (since (autumn 2024))
+
+  , entry "Department of Mathematics, Undergraduate Honors Committee" (since (autumn 2021))
+
+  , entry "Department of Mathematics, Graduate Student Mentoring" (since (autumn 2020))
+
+  , entry "Department of Mathematics, Education track coordinator and advisor" (since (autumn 2019))
+
+  , entry "Department of Mathematics, Teacher Education Committee" (since (autumn 2019))
+
+  , entry "Department of Mathematics, Math Advisory Board Committee" (since (autumn 2018))
+
+  , entry "The Ohio State University, Committee on Academic Technology (CAT), Chair" (2026 ~> 2027)
+
+  , entry "The Ohio State University, Committee on Academic Technology (CAT)" (2024 ~> 2027)
 
   , entry "The College Mathematics Journal, Associate Editor" (since 2024)
 
-  , entry "arXiv, moderator for math.AT" (since 2024)
-
-  , entry "The Ohio State University, Committee on Academic Technology (CAT), member" (since (autumn 2024))
-
-  , entry "AMS Young Scholarship Awards Selection Committee, member" (july 2024 ~> june 2027)
-
-  , entry "AMS Young Scholarship Awards Selection Committee, Chair" (july 2025 ~> june 2026)
+  , entry "arXiv, moderator for math.AT" (since 2023)
 
   , entry "arXiv, moderator for math.KT" (2024 ~> 2025)
 
-  , entry "AMS Award for Impact on Teaching and Learning of Mathematics Selection Committee" (february 2025 ~> january 2027)
+  , entry "Ohio Section of the MAA, Committee on Curriculum (CONCUR), Chair" (since (april 2024))
+
+  , entry "AMS Award for Impact on Teaching and Learning of Mathematics Selection Committee" (february 2025 ~> january 2029)
+
+  , entry "AMS Young Scholars Awards Selection Committee" (july 2024 ~> june 2027)
+
+  , entry "AMS Young Scholars Awards Selection Committee, Chair" (july 2025 ~> june 2026)
+
+  , entry "Department of Mathematics, Advisory Committee, ex officio" (2023 ~> 2026)
+
+  , entry "Department of Mathematics, Zassenhaus Lecture Selection Committee" (2023 ~> 2025)
+
+  , entry "The Ohio State University, Committee on Academic Misconduct (COAM)" (2021 ~> 2024)
+
+  , entry "Department of Mathematics, Undergraduate Studies Committee, Chair" (2022 ~> 2023)
+
+  , entry "Department of Mathematics, Undergraduate Studies Committee" (2020 ~> 2022)
+
+  , entry "Department of Mathematics, Advisory Committee" (2020 ~> 2022)
+
+  , entry "Department of Mathematics, Calculus Academic Coordinator" (2020 ~> 2022)
+
+  , entry "Department of Mathematics, Service Instruction Subcommittee, Chair" (2019 ~> 2020)
+
+  , entry "Department of Mathematics, Graduate Recruitment Committee (Math for Educators MMS)" (2014 ~> 2019)
 
   , entry "[Ohio Math Initiative](https://www.ohiohighered.org/math), Subgroup 3 Co-lead" (since 2014)
 
@@ -37,7 +81,9 @@ service =
   -- https://www.simonsfoundation.org/event/mps-conference-on-quantitative-topology-and-related-areas/
   , entry "Simons Foundation, MPS Conference on Quantitative Topology and Related Areas, organizer" (february 21 2024 ~> february 23 2024)
 
-  , entry "Chair of the Arnold Ross Lecture Series Committee" (february 2022 ~> january 2024)
+  , entry "AMS Arnold Ross Lecture Series Committee, Chair" (february 2022 ~> january 2024)
+
+  , entry "AMS Arnold Ross Lecture Series Committee" (february 2021 ~> january 2024)
 
   , entry "[Organize American Institute of Mathematics workshop on interactive assessments in open source textbooks](https://aimath.org/workshops/upcoming/interacttextbook/)" (december 9 2019 ~> december 13 2019)
 
@@ -72,7 +118,7 @@ service =
 
   , entry "The Ohio State University, [Special Year in Geometry and Topology](http://www.math.osu.edu/~math-indira/SGGT.html), Proceedings Co-editor" (2013 ~> 2017)
 
-  , entry "The Ohio State University, eLearning Committee" (2012 ~> 2016)
+  , entry "Department of Mathematics, eLearning Committee" (2012 ~> 2017)
       & note "Organized technology enhanced lectures and built [mooculus.osu.edu](https://mooculus.osu.edu/)."
 
   -- STEAM Panel at Wizard World Comic Con – July 30, 2016 STEAM Factory
