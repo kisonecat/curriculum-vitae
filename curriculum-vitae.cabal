@@ -1,0 +1,86 @@
+cabal-version:      3.0
+name:               curriculum-vitae
+version:            1.0.0
+synopsis:           A DSL for writing a curriculum vitae, rendered to LaTeX and HTML
+author:             Jim Fowler
+maintainer:         fowler@math.osu.edu
+build-type:         Simple
+extra-source-files:
+  swisscv/swisscv.cls
+  assets/cv.css
+  papers.bib
+  other-papers.bib
+
+common shared
+  default-language:   GHC2021
+  default-extensions:
+    LambdaCase
+    OverloadedStrings
+  ghc-options:        -Wall -Wno-name-shadowing
+
+-- The DSL: nothing in here knows whose CV it is.
+library
+  import:          shared
+  hs-source-dirs:  src
+  exposed-modules:
+    CV
+    CV.Bib
+    CV.Bib.Format
+    CV.Bib.Parse
+    CV.Bib.TeX
+    CV.Date
+    CV.Document
+    CV.Items
+    CV.Main
+    CV.Render.Html
+    CV.Render.LaTeX
+    CV.Rich
+  build-depends:
+    , base              >=4.16 && <5
+    , bytestring
+    , containers
+    , directory
+    , file-embed
+    , filepath
+    , lucid
+    , megaparsec
+    , process
+    , template-haskell
+    , texmath
+    , text
+    , time
+    , transformers
+    , xml
+
+-- The content: one person's CV, written in the DSL.
+executable cv
+  import:             shared
+  hs-source-dirs:     vita
+  main-is:            Main.hs
+  default-extensions: QuasiQuotes
+  other-modules:
+    Fowler
+    Fowler.Awards
+    Fowler.Conferences
+    Fowler.Education
+    Fowler.Positions
+    Fowler.Publications
+    Fowler.Service
+    Fowler.Software
+    Fowler.Talks
+  build-depends:
+    , base
+    , curriculum-vitae
+    , file-embed
+    , text
+
+test-suite spec
+  import:             shared
+  type:               exitcode-stdio-1.0
+  hs-source-dirs:     test
+  main-is:            Spec.hs
+  default-extensions: QuasiQuotes
+  build-depends:
+    , base
+    , curriculum-vitae
+    , text

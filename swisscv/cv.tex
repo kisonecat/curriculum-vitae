@@ -1,0 +1,77 @@
+% Sample CV for swisscv.cls — all people, places and papers are fictional.
+% Build:  xelatex cv && biber cv && xelatex cv   (or latexmk -xelatex cv)
+\documentclass{swisscv}          % options: a4paper, accent=1F4FD1
+\addbibresource{publications.bib}
+
+\name{Miriam L.}{Hartwell}
+\position{Professor of Earth \& Planetary Sciences}
+\affiliation{Director, Center for Climate Dynamics · Lakeshore University}
+\contact{%
+  210 Hollis Hall\\
+  Lakeshore University\\
+  \href{mailto:hartwell@lakeshore.edu}{hartwell@lakeshore.edu}\\
+  \href{https://miriamhartwell.org}{miriamhartwell.org}\\
+  ORCID 0000-0000-0000-0000}
+\cvfooter{Hartwell / CV}{12.2026}
+\highlightauthor{Hartwell}       % bolds this family name in every citation
+
+\begin{document}
+\makecvheader
+
+\cvsection{Appointments}
+\cventry{2022--}{\textbf{Director}, Center for Climate Dynamics, Lakeshore University}
+\cventry{2019--}{\textbf{Professor}, Earth \& Planetary Sciences, Lakeshore University}
+\cventry{2024}{\textbf{Visiting Professor}, Kessler Institute, Bergen}
+\cventry{2013--2019}{\textbf{Associate Professor}, Lakeshore University}
+\cventry{2008--2013}{\textbf{Assistant Professor}, University of Westbrook}
+\cventry{2006--2008}{\textbf{Postdoctoral Fellow}, Northfield Institute of Technology}
+
+\cvsection{Education}
+\cventry{2006}{\textbf{Ph.D., Atmospheric Science}, Northfield Institute of Technology}
+\cventry{2000}{\textbf{B.A., Physics}, summa cum laude, Carrow College}
+
+\cvsection{Honors}
+\cventry{2021}{Fellow, American Geophysical Union}
+\cventry{2018}{Distinguished Teaching Award, Lakeshore University}
+\cventry{2010}{NSF CAREER Award}
+
+\cvsection{Selected publications}[%
+  \cvstat{124}{articles}\cvstat{21,400}{citations}\cvstat{58}{h-index}]
+\cvpublications[keyword=selected]
+\cvnote{* advisee · complete list from p.~2}
+
+\cvsection{Invited talks}[68 since 2008]
+\cventry{2025}{\textbf{Keynote}, EGU General Assembly, Vienna}
+\cventry{2024}{\textbf{Distinguished Lecture}, Kessler Institute, Bergen}
+\cventry{2023}{\textbf{Plenary}, AMS Annual Meeting, Denver}
+\cventry{2022}{\textbf{Physics Colloquium}, Carrow College}
+
+\cvpagebreak
+
+\cvsection{Research funding}[\$4.2M active as PI]
+\cventry{2023--2028}{\textbf{PI}, NSF Climate \& Large-Scale Dynamics. \emph{Jet-stream waviness and compound heat extremes.} \$1,450,000}
+\cventry{2022--2027}{\textbf{PI}, Center for Climate Dynamics core award, Lakeshore University. \$2,000,000}
+\cventry{2021--2026}{\textbf{PI}, NOAA Climate Program Office. \emph{Flash-drought onset in seasonal forecasts.} \$780,000}
+\cventry{2019--2023}{\textbf{Co-PI}, DOE Regional \& Global Model Analysis. \$1,100,000}
+
+\cvsection{Journal articles}[\cvsublabel{* advisee}]
+\cvpublications[type=article]
+
+\cvsection{Book chapters}
+\cvpublications[type=incollection]
+
+\cvsection{Advising}
+\cventry{current}{6 Ph.D. students, 2 postdoctoral researchers}
+\cventry{graduated}{14 Ph.D., 9 M.S.; former advisees on faculty at 7 universities}
+
+\cvsection{Teaching}
+\cventry{2014--}{\textbf{EPS 340} Atmospheric Dynamics (graduate)}
+\cventry{2019--}{\textbf{EPS 120} Climate Change: Science \& Society (300+ students)}
+\cventry{2013--}{\textbf{EPS 410} Seminar in Regional Climate}
+
+\cvsection{Service}
+\cventry{2020--}{\textbf{Editor}, \emph{Journal of Climate}}
+\cventry{2023--}{\textbf{Member}, AGU Atmospheric Sciences Section Executive Committee}
+\cventry{2021--2024}{\textbf{Chair}, Graduate Admissions, Earth \& Planetary Sciences}
+\cventry{2017--2020}{\textbf{Associate Editor}, \emph{Geophysical Research Letters}}
+\end{document}

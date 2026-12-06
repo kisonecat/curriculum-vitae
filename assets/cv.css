@@ -1,0 +1,294 @@
+/* The web counterpart of swisscv.cls: the same grid, type and colour. */
+
+.cv {
+  --accent: #c2381b;
+  --ink: #111111;
+  --muted: #4d4d4d;
+  --paper: #ffffff;
+  --hairline: #11111133;
+  --label-width: 11rem;
+  --gutter: 2rem;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  box-sizing: border-box;
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 4rem;
+  color: var(--ink);
+  font: 400 0.95rem/1.45 var(--sans);
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+}
+
+@media (prefers-color-scheme: dark) {
+  .cv {
+    --accent: #ff7a5c;
+    --ink: #ededed;
+    --muted: #a8a8a8;
+    --paper: #131313;
+    --hairline: #ededed33;
+  }
+}
+
+html:has(> body > .cv) {
+  background: #ffffff;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:has(> body > .cv) {
+    background: #131313;
+  }
+}
+
+body:has(> .cv) {
+  margin: 0;
+}
+
+.cv *,
+.cv *::before,
+.cv *::after {
+  box-sizing: inherit;
+}
+
+.cv a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.cv a:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
+.cv strong {
+  font-weight: 600;
+}
+
+.cv code {
+  font: 0.88em var(--mono);
+  overflow-wrap: anywhere;
+}
+
+.cv math {
+  font-size: 1.05em;
+}
+
+/* ------------------------------------------------------------ header */
+
+.cv-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--gutter);
+  padding-bottom: 1.1rem;
+  border-bottom: 3px solid var(--ink);
+}
+
+.cv-name {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2.6rem, 9vw, 3.7rem);
+  font-weight: 600;
+  line-height: 0.95;
+  letter-spacing: -0.028em;
+}
+
+.cv-name span {
+  display: block;
+}
+
+.cv-position,
+.cv-affiliation {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.35;
+}
+
+.cv-affiliation {
+  color: var(--muted);
+}
+
+.cv-contact {
+  flex: none;
+  font: normal 0.8rem/1.55 var(--mono);
+  text-align: right;
+}
+
+/* ---------------------------------------------------------- sections */
+
+.cv-section {
+  display: grid;
+  grid-template-columns: var(--label-width) minmax(0, 1fr);
+  column-gap: var(--gutter);
+  padding: 1rem 0 0.9rem;
+  border-top: 1px solid var(--ink);
+}
+
+.cv-header + .cv-section {
+  border-top: 0;
+}
+
+/* The label keeps its section company down a long list. */
+.cv-label {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+}
+
+.cv-label h2 {
+  margin: 0.2rem 0 0;
+  color: var(--accent);
+  font: 500 0.78rem/1.4 var(--mono);
+  letter-spacing: 0.085em;
+  text-transform: uppercase;
+}
+
+.cv-caption {
+  margin: 0;
+  color: var(--muted);
+  font: 0.78rem/1.4 var(--mono);
+}
+
+.cv-stat {
+  margin: 0.55rem 0 0;
+  color: var(--muted);
+  font: 0.78rem/1.3 var(--mono);
+}
+
+.cv-stat strong {
+  display: block;
+  color: var(--ink);
+  font: 600 1.5rem/1.1 var(--sans);
+}
+
+/* ----------------------------------------------------------- entries */
+
+.cv-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 1.25rem;
+  margin-bottom: 0.4rem;
+}
+
+.cv-line {
+  color: var(--muted);
+}
+
+.cv-note {
+  color: var(--muted);
+  font-size: 0.88em;
+}
+
+.cv-date {
+  font: 0.82rem/1.65 var(--mono);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.cv-pub {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr);
+  margin-bottom: 0.55rem;
+}
+
+.cv-pub p {
+  margin: 0;
+}
+
+.cv-year {
+  font: 0.82rem/1.65 var(--mono);
+}
+
+.cv-remark {
+  margin: 0.2rem 0 0.4rem;
+  color: var(--muted);
+  font: 0.78rem/1.5 var(--mono);
+}
+
+/* ------------------------------------------------------------ footer */
+
+.cv-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--ink);
+  color: var(--muted);
+  font: 0.75rem var(--mono);
+}
+
+/* ------------------------------------------------------ small screens */
+
+@media (max-width: 44rem) {
+  .cv {
+    padding: 2rem 1.1rem 3rem;
+  }
+
+  .cv-header {
+    display: block;
+  }
+
+  .cv-contact {
+    margin-top: 1rem;
+    text-align: left;
+  }
+
+  .cv-section {
+    display: block;
+  }
+
+  .cv-label {
+    position: static;
+    margin-bottom: 0.6rem;
+  }
+
+  .cv-stat {
+    display: inline-block;
+    margin-right: 1.25rem;
+  }
+
+  .cv-entry {
+    display: block;
+    margin-bottom: 0.7rem;
+  }
+
+  .cv-date {
+    color: var(--muted);
+    text-align: left;
+    white-space: normal;
+  }
+
+  .cv-date div {
+    display: inline;
+  }
+
+  .cv-date div + div::before {
+    content: " \00b7  ";
+  }
+}
+
+/* ------------------------------------------------------------- print */
+
+@media print {
+  .cv {
+    --ink: #111111;
+    --muted: #4d4d4d;
+    --accent: #c2381b;
+    max-width: none;
+    padding: 0;
+    font-size: 9.5pt;
+  }
+
+  .cv-label {
+    position: static;
+  }
+
+  .cv-entry,
+  .cv-pub {
+    break-inside: avoid;
+  }
+}

@@ -7,3 +7,16 @@ auto/
 *.pdf
 *.png
 *.html
+
+dist-newstyle/
+_build/
+result
+result-*
+
+# editor droppings
+*~
+\#*\#
+.\#*
+
+# PDFs from the old Ruby system, kept locally
+old-output/
