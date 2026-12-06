@@ -1,5 +1,7 @@
 # coding: utf-8
 
+# coding: utf-8
+
 # I think in the professional activities you should put the steam
 # factory thing. I also feel like you should be putting some mention
 # of your supremacy at the MOOC, being number one on itunes, listed on
@@ -9,6 +11,10 @@
 
 # Can't you list all the panels you are particpating on for
 # professional activity?
+
+# Subject: Recent appearance on Voices of Excellence
+# https://soundcloud.com/voices_arts_sciences/voices-of-excellence-jim-fowler/s-4dzay
+
 
 ################################################################
 section('Education')
@@ -25,7 +31,25 @@ degree('A.B. in Mathematics, \textit{summa cum laude}, June 2003.\\\\ Junior Phi
 ################################################################
 section('Employment and Teaching')
 
-teaching('The Ohio State University', 'Assistant Professor', '2014--Present')
+teaching('The Ohio State University', 'Professor', '2026--Present')
+
+teaching('The Ohio State University', 'Associate Professor', '2020--2026')
+
+flavor('Mathematics 3345H: Honors Foundations of Higher Mathematics')
+flavor('Mathematics 4345: Formal Proof')
+flavor('Mathematics 5520H: Honors Linear Algebra and Differential Equations')
+flavor('Mathematics 5522H: Honors Complex Analysis')
+flavor('Mathematics 4182H: Honors Analysis II')
+flavor('Mathematics 6802: Algebraic Topology II')
+flavor('Mathematics 6701: Differentiable Manifolds')
+flavor('Mathematics 6702: Differentiable Geometry')
+flavor('Mathematics 7851: Differentiable Topology')
+
+flavor('Independent study courses on category theory, differential topology, homotopy type theory, geometric group theory.')
+
+teaching('Ross Mathematics Foundation', 'Ross Mathematics Program', 'Summer 2019--Present')
+
+teaching('The Ohio State University', 'Assistant Professor', '2014--2020')
 
 flavor('Mathematics 5520H: Honors Linear Algebra and Differential Equations')
 flavor('Mathematics 2162.02: Accelerated Calculus II for Honors Engineers')
@@ -33,7 +57,9 @@ flavor('Mathematics 5801: General Topology and Knot Theory')
 flavor('Mathematics 2153: Calculus 3')
 flavor('Mathematics 2568: Linear Algebra.')
 
-teaching('The Ohio State University', 'Ross Mathematics Program', 'Summer 2010--Present')
+teaching('The Ohio State University', 'Ross Mathematics Program', 'Summer 2010--2018')
+
+teaching('Erd\H{o}s Institute', 'Data science bootcamp, instructor', 'May 2019')
 
 teaching('The Ohio State University', 'Program Manager', '2013--2014')
 
@@ -118,8 +144,17 @@ flavor('Graded homework and ran weekly recitation sessions for multivariable cal
 ################################################################
 section('Awards, Fellowships, Grants')
 
-award(link('https://www.youtube.com/user/kisonecat/about','Four million views on YouTube'), 'May 2019')
-flavor('My calculus videos have been viewed more than 4 million times.')
+award(link('https://www2.ed.gov/programs/otp/awards.html','Department of Education Grant P116T230012'), '2023--2026')
+flavor('\\textbf{\$2.125 million}; scaling Ximera for enduring impact')
+
+award(link('http://www.nsf.gov/awardsearch/showAward?AWD_ID=1915438','NSF Grant DUE--1915438'), '2019--2025')
+flavor('\$320k to build an edtech platform (Doenet) empowering faculty to run online learning experiments')
+
+award(link('http://www.nsf.gov/awardsearch/showAward?AWD_ID=1916606','NSF Grant DUE--1916606'), '2019--2023')
+flavor('Recommended for funding; \$140k for the Young Mathematicians Conference')
+
+award(link('https://www.youtube.com/user/kisonecat/about','Millions of views on YouTube'), 'May 2019')
+flavor('My calculus videos have been viewed more than 6.5 million times.')
 
 award(link('http://www.aplu.org/projects-and-initiatives/stem-education/seminal/about-seminal/','Building a Buckeye calculus community (SEMINAL)'), 'February 2018') # --Aug 2020')
 flavor('\$90k to sustain success in implementing active learning in undergraduate mathematics classes ')
@@ -131,7 +166,6 @@ award(link('http://www.nsf.gov/awardsearch/showAward?AWD_ID=1505246','NSF Grant 
 flavor('\$248k for creating and curating linear algebra materials.')
 
 #\item \$8k matching funds for an Ohio State ``Affordable Learning Open Impact Grant.''  \textit{Awarded December 2015.}                                                                        
-
 #\item \$95k from the Office of Distance Education and eLearning along with Enrollment Services \& Undergraduate Education for the open calculus project.  \textt{Signed February 2015.}
 
 award(link('http://www.crestron.com/about/awards/summum_bonum_awards/','Crestron Summum Bonum Award for Excellence in Teaching'), 'March 2014')
@@ -158,6 +192,7 @@ flavor('Awarded to the student with the highest record in mathematics.')
 award('Robert Fletcher Rogers Prize' + ', Harvard University','May 2003')
 flavor('Awarded to the two students who gave the best talks at the undergraduate mathematics table.')
 
+
 #\award{\href{http://isites.harvard.edu/icb/icb.do?keyword=k1985&pageid=icb.page29684}
 award(link('http://isites.harvard.edu/icb/icb.do?keyword=k1985&pageid=icb.page29684','Certificate of Distinction in Teaching') + ', Derek Bok Center for Teaching and Learning','Fall 2000')
 #% math25a
@@ -168,6 +203,30 @@ award(link('http://isites.harvard.edu/icb/icb.do?keyword=k1985&pageid=icb.page29
 #flavor('I am interested broadly in topology and geometry;
 #specifically, I study surgery theory, geometric group theory, and
 #group actions on manifolds.')
+
+################################################################
+section('Software')
+
+software('Ximera Project','https://github.com/ximeraProject','2012--Present')
+
+flavor('I serve as the technical lead for Ximera, an educational technology platform that reaches hundreds of thousands of learners each year and is now supported by a \$2.125 million grant from the Department of Education.')
+
+software('Doenet','https://github.com/doenet','2019--Present')
+
+flavor('The NSF-funded Doenet project facilitates the creation of interactive worksheets via a declarative XML-based language for describing math problems.')
+
+software('manifolds-in-lean','https://github.com/kisonecat/manifolds-in-lean','2025')
+
+flavor('Progress toward a classification of 1-manifolds in Lean.')
+
+software('TikZJax','https://github.com/kisonecat/tikzjax','2019--Present')
+
+flavor('Using my Pascal compiler targeting WebAssembly, a TikZ environment that runs entirely client-side in the browser.')
+
+software('autocut','https://github.com/kisonecat/autocut','2012--2021')
+
+flavor('Tools for producing videos quickly: this tool takes a list of video files, listens to the audio to determine where one starts and stops speaking, and builds an edit list suitable to be ingested by other tools.')
+
 
 ################################################################
 section('Publications')
@@ -191,11 +250,111 @@ pizza_seminar = 'Pizza Seminar'
 osu_ggt_seminar = 'OSU Geometric Group Theory Seminar'
 quantum_topology_seminar = 'OSU Quantum Topology Group'
 
-#\newcommand{\conferencetalk}[3]{\subsubsection*{\textbf{#1}}#2\hfill{#3}}
+conference_talk("GradeDescent",
+                "Creating Evidence-Based Resources for the STEM Education Community",
+                "",
+                "Ohio Network of College STEM Educators",'October 31, 2026')
 
-#\conferencetalk{\href{http://www.msri.org/calendar/workshops/WorkshopInfo/469/show_workshop}%
 
-# colloquium at wittenberg
+conference_talk("Assessment with machine learning and LLMs",
+                "AMS Special Session on 30 Years of WeBWorK: The State and Direction of Online Mathematics Assessment",
+                "",
+                'Joint Math Meeting 2026','January 6, 2026')
+
+local_talk('Topology in Lean and Mathlib',
+'Topology Seminar',
+'November 20, 2025')
+
+local_talk('The (Re)Design of the Ximera Server',
+'Ximera Workshop 10',
+'May 13, 2025')
+
+conference_talk("Manifolds in Lean",
+                "AMS Special Session on Mathematics Informed by Computing",
+                "",
+                'Joint Math Meeting 2025','January 10, 2025')
+
+local_talk('Homotopy Type Theory and Univalence',
+'Invitations to Mathematics',
+'November 6, 2024')
+
+conference_talk("Lean for topological spaces and manifolds",
+                "Workshop at Spring Topology and Dynamics 2024",
+                "",
+                "UNC Charlotte", "March 6, 2024")
+
+# JMM talk in 2024?
+conference_talk("Distributed Open Education Network (Doenet)",
+                "Special Session on Outcomes and Innovations from NSF Undergraduate Education Programs in the Mathematical Sciences",
+                "",
+                'Joint Math Meeting 2024','January 6, 2024')
+
+conference_talk("Lessons from the Calculus Knowledge Assessment",
+                "Florida International University Math Education Seminar",
+                "",
+                'Zoom','April 19, 2023')
+
+conference_talk("Calculus coordination and classroom practice at Ohio State",
+                "St. Louis University Department of Mathematics",
+                "",
+                'Zoom','November 2, 2022')
+
+conference_talk('Bitcoin and healthcare',
+                'David R. Kelly Lecturer in Medical Economics',
+                'https://medicine.osu.edu/departments/otolaryngology/education/cme/alumni-symposium',
+'Department of Otolaryngology, Head and Neck Surgery','June 17, 2022')
+
+conference_talk("Lessons from the Calculus Knowledge Assessment",
+                "Quantitative Methodology Center",
+                "","Ohio State University","April 15, 2022")
+
+local_talk('What is mathlib?',
+'OSU Radical Pi',
+'March 9, 2022')
+
+conference_talk('Mathematics modeling tasks for calculus',
+                'Invited CONSACT Address',
+'http://sections.maa.org/ohio/newsletter/Fall2021.pdf',
+'Ohio MAA Section Meeting','October 16, 2021')
+
+conference_talk('Proofgramming, an introduction to Coq',
+                'Invitations to Mathematics',
+                'https://math.osu.edu/',
+'Ohio State University','September 15, 2021')
+
+conference_talk('Community Building in Online Courses, Panelist',
+                'ASC Teaching Forum',
+                'https://ascode.osu.edu/asc-teaching-forums/community-building-online-courses',
+'Ohio State University','May 13, 2021')
+
+conference_talk('Free group actions on $S^n \times S^n$',
+                'Topology seminar',
+                'https://math.osu.edu/',
+'Ohio State University','April 20, 2021')
+
+conference_talk('$p$-adic numbers',
+'Math Collaboration Group',
+'','Organized by Aedin Pereira','January 24, 2021')
+
+conference_talk('Some iterative geometry',
+'Undergraduate Mathematics Club',
+'https://events.uconn.edu/event/79150/2020-10-07',
+'University of Connecticut','October 7, 2020')
+
+conference_talk('Moving the Ross Mathematics Program to an online format',
+'CMS COVID-19 Research and Education Meeting',
+'https://ccrem20.cms.math.ca/',
+'Canadian Mathematical Society','July 13--16, 2020')
+
+local_talk('Using Agda as a proof-assistant',
+'OSU Radical Pi',
+'February 19, 2020')
+
+local_talk('Imaginarium presentation: retro math games',
+           'Innovate, Ohio State University',
+           'May 17, 2019')
+
+# online talk to Priya Malhotra's school
 
 local_talk('CAT(0) Square Complexes',
 'Wittenberg University, Mathematics Department Colloquium',
@@ -215,6 +374,16 @@ local_talk('CAT(0) Square Complexes',
 local_talk('Webinar on Open Educational Resources in Mathematics',
 'Ohio Mathematics Initiative, Subgroup 3',
 'April 10, 2019')
+
+conference_talk('Degrees of maps between Lie groups',
+'Spring Topology and Dynamics Conference',
+'https://www.uab.edu/cas/mathematics/mathnews/stdc',
+'University of Alabama at Birmingham','March 15, 2019')
+
+conference_talk('Summer programs in the US: a historical overview',
+'Roundtable for Math and Science Summer Programs',
+'http://scgp.stonybrook.edu/archives/27797',
+'Simons Center for Geometry and Physics','February 22, 2019')
 
 conference_talk('Maximizing Student Outcomes in Flipped Classrooms',
 'Project NExT Workshop on Flipped Classroom',
@@ -237,10 +406,6 @@ local_talk('Creating open educational resources as if they were open-source soft
 local_talk('Calculus Redesign',
 'Strong Start to Finish Kickoff, Greater Columbus Convention Center',
 'October 5, 2018')
-
-local_talk('Mathematics as collaborative storytelling',
-'Mount Leadership Summit, Ohio State University',
-'September 23, 2018')
 
 local_talk('Mathematics as collaborative storytelling',
 'Mount Leadership Summit, Ohio State University',
@@ -685,6 +850,11 @@ math_table,'December 12, 2000')
 ################################################################
 section('Other conferences attended')
 
+attended('https://aimath.org/workshops/upcoming/cyberinfrastructure/',
+'Open-source cyberinfrastructure supporting mathematics research',
+'American Institute of Mathematics',
+'December 4--8, 2023')
+
 attended('http://affordablelearning.ohiolink.edu/blog/the-ohio-oer-grant-summit-kickoff-event-thursday-october-19',
 'Ohio OER Grant Summit',
 'North Central State College',
@@ -694,7 +864,6 @@ attended('knowledgeworks.org/future-learning',
 'Making Sense of the Future of Learning',
 'KnowledgeWorks',
 'May 24--25, 2016')
-
 
 attended('http://sites.baylor.edu/topology-conference/',
 'Spring Topology and Dynamics Conference',
@@ -790,11 +959,44 @@ attended('http://www.math.virginia.edu/TopologyConf/',
 
 section('Professional activities and service')
 
+# referee for PRIMUS September 2020
+
+#I am writing to let you know that the Committee on Committees has identified you as an ideal candidate to serve as the Chair of the Young Scholars Awards Selection Committee for a term of one year beginning 7/1/2025 and ending 6/30/2026. View the committee charge. The President believes that you have much to contribute to this committee as chair and very much hopes that you will accept this invitation.
+
+service('Vice chair for undergraduate studies', 'Autumn 2023 -- Present')
+
+service('The College Mathematics Journal, Associate Editor', '2024--Present')
+
+service('arXiv, moderator for math.AT', '2024--Present')
+
+service('The Ohio State University, Committee on Academic Technology (CAT), member', 'Autumn 2024--Present')
+
+service('AMS Young Scholarship Awards Selection Committee, member', 'July 2024 -- June 2027')
+service('AMS Young Scholarship Awards Selection Committee, Chair', 'July 2025 -- June 2026')
+
+service('arXiv, moderator for math.KT', '2024--2025')
+
+service('AMS Award for Impact on Teaching and Learning of Mathematics Selection Committee', 'February 2025 -- January 2027')
+
+service(link('https://www.ohiohighered.org/math','Ohio Math Initiative') + ', Subgroup 3 Co-lead', '2014--Present')
+service('Ohio Mathematics Initiative, Subgroup 3: Communications, member', '2014--Present')
+
+service('Spring Topology and Dynamics Conference, Steering Committee', '2016--Present')
+
+
+
+service('Spring Topology and Dynamics Conference, Geometric Topology special session organizer, UNC Charlotte', 'March 6--9, 2024')
+
+# https://www.simonsfoundation.org/event/mps-conference-on-quantitative-topology-and-related-areas/
+service('Simons Foundation, MPS Conference on Quantitative Topology and Related Areas, organizer', 'February 21--23, 2024')
+
+service('Chair of the Arnold Ross Lecture Series Committee', 'February 2022--January 2024')
+
 service(link('https://aimath.org/workshops/upcoming/interacttextbook/','Organize American Institute of Mathematics workshop on interactive assessments in open source textbooks'), 'December 9--13, 2019')
 
-service('The Ohio State University, ' + link('https://steamfactory.osu.edu/','STEAM Factory') + ', Founding Director, Executive Director', '2012--Present')
+service('The Ohio State University, ' + link('https://steamfactory.osu.edu/','STEAM Factory') + ', Founding Director, Executive Director', '2012--2019')
 
-service('Spring Topology and Dynamics Conference, Steering Commitee', '2016--Present')
+service('The Ohio State University, Office of Distance Education and eLearning, video conferencing product evaluation', 'August 2018--January 2019')
 
 service('The Ohio State University, Intellectual Property, Patents, and Copyrights Committee, Chairperson', 'August 2018--June 2019')
 
@@ -804,11 +1006,7 @@ service('Spring Topology and Dynamics Conference, Geometric Topology special ses
 
 service('Spring Topology and Dynamics Conference, Geometric Topology special session organizer, Bowling Green', 'May 14--16, 2015')
 
-service('Ohio Mathematics Initiative, Subgroup 3: Communications Co-chair', '2015--Present')
-
-service('Ohio Mathematics Initiative, Subgroup 3: Communications', '2014--Present')
-
-service('The Ohio State University, Committee on Distance Education, Libraries, Information Technology', '2014--Present')
+service('The Ohio State University, Committee on Distance Education, Libraries, Information Technology', '2014--2022')
 
 # when did this end exactly?
 service('The Ohio State University, Distance Education Steering Committee', '2014--Spring 2015')
@@ -821,13 +1019,13 @@ service('The Ohio State University, New Media in the Classroom', 'Autumn 2014')
 
 service('The Ohio State University, Intellectual Property, Patents, Copyright Senate Committee Chairperson', 'August 2015--June 2016')
 
-service('The Ohio State University, Intellectual Property, Patents, Copyright Senate Committee', '2013--Present')
+service('The Ohio State University, Intellectual Property, Patents, Copyright Senate Committee', '2013--2019')
 
 service('The Ohio State University, Data Analysis Hiring Committee', '2013')
 
 service('The Ohio State University, ' + link('http://www.math.osu.edu/~math-indira/SGGT.html','Special Year in Geometry and Topology') + ', Proceedings Co-editor', '2013--2017')
 
-service('The Ohio State University, eLearning Committee', '2012--Present')
+service('The Ohio State University, eLearning Committee', '2012--2016')
 flavor('Organized technology enhanced lectures and built ' + link('https://mooculus.osu.edu/','mooculus.osu.edu') + '.')
 
 #STEAM Panel at Wizard World Comic Con – July 30, 2016 STEAM Factory
@@ -839,8 +1037,7 @@ flavor('Organized technology enhanced lectures and built ' + link('https://moocu
 #included fellow STEAM members Robert Pyatt, Lauren Jones, and Jim
 #Fowler.
 
-
-service(link('http://www.math.osu.edu/~fowler.291/topology/','The Ohio State University, Topology Seminar Co-Coordinator'), '2010--Present')
+service(link('http://www.math.osu.edu/~fowler.291/topology/','The Ohio State University, Topology Seminar Co-Coordinator'), '2010--2019')
 
 service('Ohio Board of Regents, Ohio Textbook Affordability Summit' + ', Faculty Panelist','September 27, 2013')
 
@@ -857,6 +1054,8 @@ flavor('Paired undergraduates with graduate student mentors; organized undergrad
 
 service('University of Chicago, ' + link('http://teaching.uchicago.edu/','Center for Teaching and Learning') + ', Panelist',['September 2007','September 2008'])
 flavor('Moderated a large-group discussion of teaching issues, including initial course design, midquarter course changes, assessment techniques, lecturing styles.')
+
+# add cryptocurrency club
 
 #section('Professional memberships')
 # AMS

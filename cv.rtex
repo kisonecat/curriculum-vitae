@@ -145,6 +145,10 @@ def local_talk(title,seminar,timeperiod)
   event_place_time(title, seminar, timeperiod)
 end
 
+def software(title,url,timeperiod)
+  event_place_time(title, link(url,"\\texttt{#{url}}"), timeperiod)
+end
+
 def service(text,timeperiod)
   text_with_time(text,timeperiod)
 end

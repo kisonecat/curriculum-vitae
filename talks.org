@@ -1,0 +1,349 @@
+conference_talk('STEAM-powered mathematics',
+'Idea Day',
+'https://uaideaday-2018.firebaseapp.com/home',
+'Upper Arlington High School','February 9, 2018')
+
+CuratedCourses
+
+local_talk('Ongoing calculus reforms in the mathematics department',
+'Center for Life Science Education, Graduate Student Seminar, Ohio State University',
+'February 8, 2018')
+
+conference_talk('The STEAM Factory: building a community of engaged academics',
+'Community Engagement Conference',
+'https://steamfactory.osu.edu/events/community-engagement-conference',
+'Ohio State University','January 25, 2018')
+
+conference_talk('Linear actions of $\mathbb{Z}/p \times \mathbb{Z}/p$ on $S^n \times S^n$',
+'AMS Contributed Paper Session on Topology and Geometry',
+'http://jointmathematicsmeetings.org/meetings/national/jmm2018/2197_progfull.html',
+'Joint Mathematics Meeting','January 12, 2018')
+
+conference_talk('Using CuratedCourses to match OER to other OER.',
+'MAA Session on The Advancement of Open Educational Resources',
+'http://jointmathematicsmeetings.org/meetings/national/jmm2018/2197_progfull.html',
+'Joint Mathematics Meeting','January 12, 2018')
+
+conference_talk('Open Resources for the Mathematics Curriculum',
+'Poster Session: Projects Supported by the NSF Division of Undergraduate Education',
+'http://jointmathematicsmeetings.org/meetings/national/jmm2018/2197_progfull.html',
+'Joint Mathematics Meeting','January 11, 2018')
+
+conference_talk('The Calculus Knowledge Assessment: an open-source instrument for measuring learning gains in calculus courses',
+'Session on the Scholarship of Teaching and Learning in Collegiate Mathematics',
+'http://jointmathematicsmeetings.org/meetings/national/jmm2018/2197_progfull.html',
+'Joint Mathematics Meeting','January 10, 2018')
+
+conference_talk('Flipping your Mathematics Course using Open Educational Resources',
+'Minicourse',
+'http://jointmathematicsmeetings.org/meetings/national/jmm2018/2197_progfull.html',
+'Joint Mathematics Meeting','January 10--12, 2018')
+
+local_talk('Ongoing calculus reforms in the mathematics department',
+'Research Initiatives on Student Progress, Ohio State University',
+'December 19, 2017')
+
+conference_talk('Talking Points',
+                'Ohio Math Initiative',
+                'https://www.ohiohighered.org/math/meetings',
+#'https://www.ohiohighered.org/sites/ohiohighered.org/files/uploads/math/Ohio%20%20Mathematics%20Chairs%20%26%20Leads%20Network%20Meeting%20Agenda%20%28November%203%2C%202017%29.pdf',
+'Ohio State University','November 3, 2017')
+
+conference_talk('Communications Strategy',
+'External Advisory Board',
+'',
+'Ohio State University','October 26, 2017')
+
+conference_talk('Ohio Math Initiative and its math pathways',
+'Engineering faculty focus group',
+'',
+'Ohio Department of Higher Education','October 2, 2017')
+
+
+local_talk('word2vec: representing English words as vectors',
+'OSU Radical Pi',
+'October 18, 2017')
+
+conference_talk('Folding paper and other math stories',
+'Columbus Science Pub',
+'https://steamfactory.osu.edu/events/columbus-science-pub-folding-paper-and-other-math-stories-dr.-jim-fowler',
+'Backstage Bistro','September 7, 2017')
+
+# erdos-pitch?
+
+conference_talk('Ximera: Collaboratively teaching calculus with online tools',
+'Ohio PKAL',
+'https://www.aacu.org/pkal/regional/ohio/2017-resources',
+'The University of Findlay','May 20, 2017')
+
+
+local_talk('Ximera','Collaboration and Commercialization Summit organized by the Ohio State College of Arts and Sciences','May 8, 2017')
+
+
+conference_talk('Calculus and OMI Update',
+'External Advisory Board',
+'',
+'Ohio State University','April 20, 2017')
+
+
+# organized by Hannah Alpert
+local_talk('Overview of 3-manifold topology','Reading seminar on Agol, Kahn, Markovic, Wise','March 3, 2017')
+
+# this was at Ohio State though
+conference_talk('Ohio Math Initiative and its math pathways',
+'Business Cluster Faculty Panel',
+'',
+'Ohio Department of Higher Education','Febuary 7, 2017')
+
+conference_talk('Calculus Re-design at Ohio State University',
+'Ohio Mathematics Chairs/Leads Network Meeting',
+'',
+'Ohio State University','January 20, 2017')
+
+
+conference_talk('Find, Review, Promote: CuratedCourses aligns OER to the course syllabus.',
+'Session on The Advancement of Open Educational Resources',
+'http://jointmathematicsmeetings.org/meetings/national/jmm2017/2180_program_saturday.html',
+'Joint Mathematics Meeting','January 7, 2017')
+
+
+conference_talk('Flipping your Linear Algebra Course using Open Educational Resources',
+'Minicourse',
+'https://jointmathematicsmeetings.org/meetings/national/jmm2017/2180_progfull.html',
+'Joint Mathematics Meeting','January 4--6, 2017')
+
+
+
+
+
+
+
+conference_talk('Calculus Redesign at Ohio State',
+'External Advisory Board',
+'',
+'Ohio State University','September 30, 2016')
+
+
+
+
+
+
+conference_talk('Discussion of Active Learning in Calculus Courses',
+'Ohio Mathematics Chairs/Leads Network Meeting',
+'https://www.ohiohighered.org/sites/ohiohighered.org/files/uploads/transfer/news/2016/OATN-News_jan2016_FINAL.pdf',
+'Ohio State University','January 22, 2016')
+
+
+
+conference_talk('What\'s in it for the Professor?  A discussion on instructor impact.',
+'Coursera Partners Conference',
+'https://conference.coursera.org/',
+'Newport Beach, California','March 2015')
+
+
+local_talk('High-dimensional unknotting, Part 1',
+'Invitations to Mathematics',
+'December 3, 2014')
+
+local_talk('High-dimensional unknotting, Part 2',
+'Invitations to Mathematics',
+'December 8, 2014')
+
+local_talk("Shor\'s algorithm",
+quantum_topology_seminar,
+'November 18, 2014')
+
+
+
+conference_talk('Reaching Online Learners: Being Smart Isn\'t Enough',
+'SXSWedu',
+'http://sxswedu.com/conference/sessions',
+'Austin, Texas','March 3--6, 2014')
+
+
+local_talk('Computing in topology and student learning',
+'Job Talk',
+'January 28, 2014')
+
+
+conference_talk('Turbocharging Our MOOCs with Mooculus',
+'EDUCAUSE',
+'http://www.educause.edu/annual-conference/2013/turbocharging-our-moocs-mooculus',
+'Anaheim, California','October 15--18, 2013')
+
+
+
+
+conference_talk('E-Learning and the MOOCS at OSU',
+'OSURA',
+'http://hr.osu.edu/osura/',
+'Columbus, Ohio','September 26, 2013')
+
+local_talk('Hyperbolic knots and their volumes',
+quantum_topology_seminar,
+'September 10, 2013')
+
+local_talk('Numeric methods in topology',
+osu_topology_seminar,
+'November 13, 2012')
+
+conference_talk('Manifolds realizing rational homotopy types',
+'AMS Special Session on Interactions Between Geometry and Topology',
+'http://www.ams.org/meetings/sectional/2201_progfull.html',
+'AMS Fall Central Sectional Meeting','October 20--21, 2012')
+
+conference_talk('Rational projective planes',
+'Spring Topology and Dynamics Conference',
+'http://www.matem.unam.mx/STDC2012/',
+'Universidad Nacional Autonoma de M\\\'exico','March 22--24, 2012')
+
+conference_talk('Poincar\\\'e duality groups',
+'Stratified Spaces: Joining Analysis, Topology and Geometry',
+'http://www.mfo.de/occasion/1150',
+'Mathematisches Forschungsinstitut Oberwolfach','December 11--17, 2011')
+
+conference_talk('Remarks on rational homology manifolds',
+'Conference in Geometric Group Theory and related topics',
+'http://www.math.osu.edu/~math-indira/lastweek.html',
+'The Ohio State University','May 30--June 3, 2011')
+
+conference_talk('Weighted algebraic topology',
+'Geometrical methods in high-dimensional topology',
+'http://www.math.osu.edu/~lafont.1/HighDimTopConf.html',
+'The Ohio State University','May 16--21, 2011')
+
+local_talk('Projective Planes',
+'OSU Radical Pi',
+'April 20, 2011')
+
+local_talk('CAT(0) square complexes',
+'OSU Math Circle',
+'April 17, 2011')
+
+conference_talk('$\mathcal B$-bounded finiteness',
+'Spring Topology and Dynamics Conference',
+'http://www.uttyler.edu/math/conferences/stdc/',
+'The University of Texas at Tyler','March 17--19, 2011')
+
+local_talk('$\mathcal B$-bounded finiteness',
+'University of Michigan',
+'March 31, 2011')
+
+
+local_talk('$\mathcal B$-bounded finiteness',
+osu_topology_seminar,
+'February 15, 2011')
+
+local_talk('A first talk on surgery',
+osu_topology_seminar,
+'October 5, 2010')
+
+conference_talk('Rational Poincar\\\'e duality groups and controlled symmetric signature',
+'Workshop in Geometric Topology',
+'http://faculty1.coloradocollege.edu/~ftinsley/Topology2010/',
+'Colorado College','June 10--12, 2010')
+
+conference_talk('Rational Poincar\\\'e duality groups and controlled symmetric signature',
+'Spring Topology and Dynamics Conference',
+'http://www2.msstate.edu/~fabel/sptop10a',
+'Mississippi State University','March 18--20, 2010')
+
+local_talk('Rational Poincar\\\'e duality and controlled symmetric signature',
+'University of Notre Dame',
+'March 4, 2010')
+
+local_talk('Rational Poincar\\\'e duality and controlled symmetric signature',
+osu_topology_seminar,
+'March 2, 2010')
+
+local_talk('Dividing a square into triangles of equal-area',
+'OSU Radical Pi',
+'January 13, 2010')
+
+local_talk('Rational Poincar\\\'e duality groups',
+osu_topology_seminar,
+'November 24, 2009')
+
+conference_talk('Rational Poincar\\\'e duality groups',
+'Ferryfest',
+'http://www.math.uchicago.edu/~shmuel/ferryfest.pdf',
+'University of Chicago','March 22--24, 2009')
+
+conference_talk('Lattices with torsion and rational homology manifolds',
+'Topology of Stratified Spaces',
+'http://www.msri.org/calendar/workshops/WorkshopInfo/469/show_workshop',
+'Mathematical Sciences Research Institute','September 8--12, 2008')
+
+local_talk('Double suspensions of homology spheres',
+farb_and_friends,
+'May 20, 2008')
+
+local_talk('The $\alpha$-approximation theorem',
+farb_and_friends,
+'November 4, 2008')
+
+local_talk('Quaternionic toric varieties',
+farb_and_friends,
+'April 4, 2008')
+
+local_talk('Hyperbolization of polyhedra',
+farb_and_friends,
+'March 7, 2008')
+
+local_talk('Classifying high-dimensional manifolds',
+farb_and_friends,
+'October 12, 2007')
+
+local_talk('Wall\'s finiteness obstruction',
+proseminar,
+'September 27, 2007')
+
+local_talk('Introduction to Surgery',
+proseminar,
+'May 29, 2007')
+
+local_talk('PL-unknotting of codimension $\geq 3$ knots',
+farb_and_friends,
+'May 11, 2007')
+
+local_talk('Building Aspherical Manifolds via Davis\' Construction',
+farb_and_friends,
+'January 25, 2007')
+
+local_talk('Approximating $L^2$ invariants by finite-dimensional analogues',
+'$L^2$ Seminar',
+'November 22, 2006')
+
+local_talk('Algebraic topology and distributed computing',
+'Applied algebraic topology seminar',
+'November 2, 2006')
+
+# I also gave a talk on Rochlin's theorem in eminar
+
+# I also gave this talk in proseminar
+local_talk('The $h$-cobordism theorem',
+eminar,'March 7, 2005')
+
+local_talk('Wall\'s finiteness obstruction',
+proseminar,'November 23, 2004')
+
+local_talk('$2$-adics and equidissections of squares',
+pizza_seminar,'November 16, 2004')
+
+local_talk('Introduction to characteristic classes',
+proseminar,'October 19, 2004')
+
+local_talk('Dissecting squares into equal-area triangles',
+math_table,'October 15, 2002')
+
+local_talk('Bounding the volume of hyperbolic 3-manifolds',
+math_table,'October 23, 2001')
+
+conference_talk('Clean geodesic journeys through hyperbolic manifolds',
+'MAA MathFest',
+'http://www.maa.org/sites/default/files/pdf/abstracts/mf2001-studentbook.pdf',
+'Madison, Wisconsin',
+'August 3, 2001')
+
+local_talk('Functions growing faster than any computable function',
+math_table,'December 12, 2000')

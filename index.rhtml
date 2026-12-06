@@ -63,6 +63,10 @@ def attended(website,conference,place,timeperiod)
   event_place_time("<a href=\"#{website}\">#{conference}</a>", place, timeperiod)
 end
 
+def software(title,url,timeperiod)
+  event_place_time(title, url, timeperiod)
+end
+
 def local_talk(title,seminar,timeperiod)
   event_place_time(title, seminar, timeperiod)
 end

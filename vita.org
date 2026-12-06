@@ -1,0 +1,39 @@
+
+
+
+
+
+
+* GRANTS
+
+\item \$95k from the Office of Distance Education and eLearning along with Enrollment Services \& Undergraduate Education for the open calculus project.  \textt{Signed February 2015.}
+
+\item \$8k matching funds for an Ohio State ``Affordable Learning Open Impact Grant.''  \textit{Awarded December 2015.}                                                                                                                     
+shouldn't I include an ALX thing on here too?
+
+
+
+
+
+award(link('http://odee.osu.edu/odee-grants/pd-grant-application','ODEE, eLearning Professional Development Grant'), 'September 5, 2013')
+
+award(link('http://outreachgrants.osu.edu/','The STEAM Factory, OSU Outreach and Engagement Impact Grant'), '2013')
+
+award(link('http://digitalunion.osu.edu/2013/04/10/innovate-2013-the-results-are-in/','``Steal My Idea\'\' Presentation Winner'), 'March 27, 2013')
+
+award(link('http://www.nsfgrfp.org','NSF Graduate Research Fellowship'), '2003--2008')
+
+award('McCormick Fellowship, University of Chicago', '2003--2005')
+
+award(link('http://www.fas.harvard.edu/~secfas/prize_descriptions.htm','Palfrey Exhibition') + ', Harvard University', 'May 2003')
+flavor('Awarded to the most distinguished scholar in the senior class holding a stipendiary scholarship.')
+
+award('Wister Prize, Harvard University','May 2003')
+flavor('Awarded to the student with the highest record in mathematics.')
+
+award('Robert Fletcher Rogers Prize' + ', Harvard University','May 2003')
+flavor('Awarded to the two students who gave the best talks at the undergraduate mathematics table.')
+
+#\award{\href{http://isites.harvard.edu/icb/icb.do?keyword=k1985&pageid=icb.page29684}
+award(link('http://isites.harvard.edu/icb/icb.do?keyword=k1985&pageid=icb.page29684','Certificate of Distinction in Teaching') + ', Derek Bok Center for Teaching and Learning','Fall 2000')
+#% math25a

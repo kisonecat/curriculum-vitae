@@ -1,0 +1,8 @@
+https://github.com/kisonecat/sequences-and-series
+https://github.com/kisonecat/m2o2c2
+https://github.com/kisonecat/interactive-phase-plots
+https://github.com/kisonecat/linearAlgebra
+https://github.com/kisonecat/utmost
+https://github.com/kisonecat/ximera-ios
+https://github.com/kisonecat/lights-out
+
